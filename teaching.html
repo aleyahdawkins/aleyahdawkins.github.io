@@ -211,29 +211,10 @@
     .games[open] summary::after { transform: translateY(3px) rotate(225deg); }
     .games summary:hover { background: #dfecee; }
     .games summary:focus-visible { outline: 3px solid #b67e39; outline-offset: 4px; }
-    .game-heading {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px 20px;
-      padding: 16px 22px;
-    }
-    .game-heading a { font-size: 15px; }
-    .games iframe {
-      display: block;
-      width: 100%;
-      height: 900px;
-      border: 0;
-      border-radius: 0 0 16px 16px;
-    }
-    @media (max-width: 880px) {
-      .games { margin-inline: -18px; }
-      .games iframe { height: 1260px; }
-    }
+    .game-entry { padding: 18px 22px; }
+    .game-entry h3 { margin-bottom: 6px; font-size: 19px; }
     @media (max-width: 480px) {
-      .games summary, .game-heading { padding: 16px 12px; }
-      .games iframe { height: 1160px; }
+      .games summary, .game-entry { padding: 16px 12px; }
     }
   </style>
 </head>
@@ -298,17 +279,13 @@
 
       <details class="games" id="interactive-math-games">
         <summary>Interactive Math Games</summary>
-        <div class="game-heading">
-          <strong>No Triangles! &mdash; Mantel and Ramsey</strong>
-          <a href="https://files.mathagents.org/aleyah-dawkins/live/9d7f089796c9c4c7d7b2ec4b2de05a95/mantel-lab/index.html"
-             target="_blank" rel="noopener noreferrer">Open game in a new tab</a>
+        <div class="game-entry">
+          <h3>
+            <a href="https://files.mathagents.org/aleyah-dawkins/live/9d7f089796c9c4c7d7b2ec4b2de05a95/mantel-lab/index.html"
+               target="_blank" rel="noopener noreferrer">No Triangles! &mdash; Mantel and Ramsey</a>
+          </h3>
+          <p>How many friendships can you draw without forming a triangle? Then try using two colors to connect every pair without making a single-color triangle.</p>
         </div>
-        <iframe
-          title="No Triangles! — Mantel and Ramsey graph games"
-          src="https://files.mathagents.org/aleyah-dawkins/live/9d7f089796c9c4c7d7b2ec4b2de05a95/mantel-lab/index.html"
-          loading="lazy"
-          referrerpolicy="no-referrer">
-        </iframe>
       </details>
     </main>
   </div>
